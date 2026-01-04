@@ -1,0 +1,261 @@
+/* Estilos básicos para la aplicación de colección */
+/* Estilo general de la aplicación ajustado a la estética de Stranger Things */
+body {
+    margin: 0;
+    /* Fuente retro para los títulos y una fuente legible para el cuerpo */
+    font-family: 'Press Start 2P', monospace, sans-serif;
+    background-color: #0b0b0b;
+    color: #f0f0f0;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #a10d20;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 4px solid #e74c3c;
+}
+
+header .subtitle {
+    font-family: sans-serif;
+    font-size: 0.8rem;
+    margin-top: 0.5rem;
+    color: #ffab91;
+}
+
+main {
+    padding: 1rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+section {
+    margin-bottom: 2rem;
+    background-color: #1f1f1f;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    padding: 1rem;
+}
+
+section h2 {
+    margin-top: 0;
+    color: #e74c3c;
+    font-size: 1.2rem;
+    font-family: 'Press Start 2P', monospace;
+}
+
+form .form-group {
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+form .form-group label {
+    margin-bottom: 0.3rem;
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+form .form-group input,
+form .form-group select,
+form .form-group textarea {
+    padding: 0.5rem;
+    border: 1px solid #444;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    background-color: #2b2b2b;
+    color: #f0f0f0;
+}
+
+form .input-with-button {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+form .input-with-button input {
+    flex: 1;
+}
+
+form .input-with-button button.scan {
+    background-color: #3498db;
+    border: none;
+    color: #fff;
+    padding: 0.5rem 0.8rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.7rem;
+}
+
+.estimated-price-wrapper {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.estimated-price-wrapper button {
+    flex-shrink: 0;
+    background-color: #3498db;
+    border: none;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.7rem;
+}
+
+form .form-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+form .form-actions button {
+    padding: 0.6rem 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+form .form-actions button[type="submit"] {
+    background-color: #2ecc71;
+    color: #fff;
+    font-size: 0.8rem;
+}
+
+form .form-actions #export-button {
+    background-color: #f39c12;
+    color: #fff;
+    font-size: 0.8rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #f0f0f0;
+}
+
+table thead {
+    background-color: #a10d20;
+    color: #fff;
+}
+
+table th, table td {
+    padding: 0.6rem;
+    border: 1px solid #333;
+    text-align: left;
+    font-size: 0.7rem;
+}
+
+table tbody tr:nth-child(odd) {
+    background-color: #161616;
+}
+
+table tbody tr:hover {
+    background-color: #2a2a2a;
+}
+
+table button.action {
+    background-color: #3498db;
+    border: none;
+    color: #fff;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.6rem;
+    margin-right: 0.3rem;
+}
+
+table button.delete {
+    background-color: #e74c3c;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #1f1f1f;
+    border-top: 1px solid #333;
+    color: #888;
+    font-size: 0.7rem;
+}
+
+/* Miniatura de la imagen en la tabla */
+.thumbnail {
+    width: 50px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* Estilos para el modal del escáner */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 1rem;
+}
+
+.modal.hidden {
+    display: none;
+}
+
+.scanner-container {
+    width: 90%;
+    max-width: 400px;
+    background-color: #0b0b0b;
+    border: 2px solid #e74c3c;
+    border-radius: 8px;
+    padding: 0;
+    box-shadow: 0 0 10px rgba(231, 76, 60, 0.6);
+}
+
+.close-scanner {
+    margin-top: 1rem;
+    background-color: #e74c3c;
+    border: none;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+
+@media (max-width: 600px) {
+    .estimated-price-wrapper {
+        flex-direction: column;
+    }
+    form .form-actions {
+        flex-direction: column;
+    }
+    table thead {
+        display: none;
+    }
+    table, table tbody, table tr, table td {
+        display: block;
+        width: 100%;
+    }
+    table tr {
+        margin-bottom: 1rem;
+    }
+    table td {
+        text-align: right;
+        position: relative;
+        padding-left: 50%;
+    }
+    table td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 0;
+        width: 50%;
+        padding-left: 0.5rem;
+        font-weight: bold;
+        text-align: left;
+    }
+}
